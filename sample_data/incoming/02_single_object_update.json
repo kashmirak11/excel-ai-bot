@@ -1,0 +1,7 @@
+{
+  "order_id": "ORD-1045",
+  "status": "Shipped",
+  "carrier": "FedEx",
+  "event_id": "evt-1045-shipped-01",
+  "confidence": 0.95
+}

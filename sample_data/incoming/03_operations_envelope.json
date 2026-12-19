@@ -1,0 +1,29 @@
+{
+  "operations": [
+    {
+      "action": "upsert",
+      "match_column": "order_id",
+      "match_value": "ORD-1043",
+      "confidence": 0.92,
+      "event_id": "evt-1043-conf-01",
+      "fields": {
+        "status": "Confirmed",
+        "carrier": "Delhivery"
+      }
+    },
+    {
+      "action": "upsert",
+      "match_column": "order_id",
+      "match_value": "ORD-1100",
+      "confidence": 0.94,
+      "event_id": "evt-1100-new-01",
+      "fields": {
+        "customer_name": "Sneha Kapoor",
+        "status": "Pending",
+        "carrier": "DTDC",
+        "quantity": 1,
+        "total_amount": 1299
+      }
+    }
+  ]
+}

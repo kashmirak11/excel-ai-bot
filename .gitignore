@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime folders created by the bot (never commit real business data)
+/incoming/
+/archive/
+/review/
+/backups/
+/logs/
+/state/
+/master/
+demo_run/
+
+# Excel lock/temp files
+~$*.xlsx
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
