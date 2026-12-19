@@ -18,6 +18,25 @@ LLMs are good at turning messy text (emails, chats, tickets) into structured JSO
 | Bad write ruins the workbook | Timestamped **backup** before every change |
 | Order doesn't exist yet | Row is **inserted**, formatting copied from the row above |
 
+## Demo
+
+| Before | After |
+|---|---|
+| ![before](docs/img/before.png) | ![after](docs/img/after.png) |
+
+**Summary sheet recalculates automatically**
+
+![summary](docs/img/summary.png)
+
+**Bad rows are quarantined, not written**
+
+![quarantine](docs/img/review.png)
+
+**Audit log**
+
+![log](docs/img/log.png)
+
+
 ## How it works
 
 ```mermaid
